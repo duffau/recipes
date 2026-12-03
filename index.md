@@ -36,4 +36,6 @@ author: Christian Duffau-Rasmussen
 - [Boller](https://duffau.github.io/recipes/boller/)
 - [Pizza Dej](https://duffau.github.io/recipes/pizza-dej/)
 - [Scones](https://duffau.github.io/recipes/scones/)
+- [Vafler](https://duffau.github.io/recipes/vafler/)
   
+
