@@ -1,8 +1,12 @@
 ---
-title: 1, 2, 3 Vafler
+titel: "Opskrift: 1-2-3 Vafler"
+forfatter: "Christian Duffau-Rasmussen"
 ---
 
-# Indegrienser
+[Alle opskrifter](https://duffau.github.io/recipes)
+
+
+# Ingredienser
 
 - 100g smør (smeltet)
 - 200g mel
