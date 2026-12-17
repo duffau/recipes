@@ -17,6 +17,9 @@ author: Christian Duffau-Rasmussen
 - [Pasta m. Kærnemælk, mynte og pistacienødder](https://duffau.github.io/recipes/pasta-kærnemælk-mynte-pistacie)
 - [Pasta m. Tomat og kikærter](https://duffau.github.io/recipes/pasta-tomat-kikærte)
 
+## Frabsk
+- [Poulet Chasseur](https://duffau.github.io/recipes/poulet-chasseur/)
+
 ## Asiatisk
 - [Biang Biang Nudler](https://duffau.github.io/recipes/biang-biang/)
 - [Pad Kra-Pao](https://duffau.github.io/recipes/pad-kra-pao/)
