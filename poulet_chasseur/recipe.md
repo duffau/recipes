@@ -2,7 +2,9 @@
 title: Poulet Chasseur
 ---
 
-[Alle opskrifter](../)
+[Alle opskrifter](https://duffau.github.io/recipes)
+
+
 
 ## Kilder:
 - [Jacques Pépin - Poulet Chasseur - YouTube](https://www.youtube.com/watch?v=LLebsk1M31M)
